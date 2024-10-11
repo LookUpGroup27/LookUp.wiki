@@ -1,11 +1,11 @@
 Welcome to the LookUp wiki!
 Here you will find important documents and notes to keep track of our team's progress.
 
-1. [Stand-Up Minutes](https://docs.google.com/spreadsheets/d/1sIpWWQ74lBx82yUkAk-VrlJXNfOHby2m3vnA2OzYOnQ/edit?usp=sharing)
+1. [Stand-Up Minutes 1](https://docs.google.com/spreadsheets/d/1sIpWWQ74lBx82yUkAk-VrlJXNfOHby2m3vnA2OzYOnQ/edit?usp=sharing)
 This document contains the progress, blockers, and plans for each team member.
 
 2. [Team Retrospective](https://docs.google.com/spreadsheets/d/1cB2G9mcmDkFXQtK-BPm5jW9xWQ9GCkbbZPX6E1Es1nQ/edit?usp=sharing)
 In this document, we record the feedback and insights from our team retrospectives. It includes what went well, what didn't, and actionable improvements for the next sprint.
 
-3. [Individual Retrospective](https://docs.google.com/spreadsheets/d/1oqscjKKtsAcrg3W6rlF6WQlXtfxCPd5NnQhQt1-BgSo/edit?usp=sharing)
+3. [Individual Retrospective (Rihab Belmekki)](https://docs.google.com/spreadsheets/d/1oqscjKKtsAcrg3W6rlF6WQlXtfxCPd5NnQhQt1-BgSo/edit?usp=sharing)
 Each team member documents their personal reflections on their contributions, challenges, and areas for growth throughout the sprint.
