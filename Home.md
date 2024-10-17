@@ -14,7 +14,8 @@ Each team member documents their personal reflections on their contributions, ch
 [Individual Retrospective (Adrien Bousquié)](https://docs.google.com/spreadsheets/d/1eqzIAkgul4uq_Fc4iXMm53feRHg574ArSVCxcaDXybA/edit?gid=1879341638#gid=1879341638)
 [Individual Retrospective (Rania Boubrik)](https://docs.google.com/spreadsheets/d/1MjME3v5dN9riumRZguTk4ER43tTPnroIpSrCbK7JDEk/edit?usp=sharing)
 [Individual Retrospective (Bencheqroun Othmane)](https://docs.google.com/spreadsheets/d/1KjVrytmpBYfFcqeJuNcNGPYnG6jVqpeV5hBpCJ5uDUI/edit?usp=sharing)
-[Individual Retrospective (Lataoui Ismail)](https://docs.google.com/spreadsheets/d/1JLIZ91BezfhJY57xDCX1aoFjjuXJAEjvA-Jr2Rt2jeU/edit?usp=sharing)
+[Individual Retrospective (Lataoui Ismail)](https://docs.google.com/spreadsheets/d/1JLIZ91BezfhJY57xDCX1aoFjjuXJAEjvA-Jr2Rt2jeU/edit?usp=sharing) 
+[Individual Retrospective (Kenza Oudrhiri)] (https://docs.google.com/spreadsheets/d/1u7dgZ2ws0q_bHvs9mc7CWKvseMSc-9e87AUBZMtx41I/edit?usp=sharing)
 
 
 4. This is the [Architecture Diagram](https://github.com/user-attachments/files/17416963/Architecture.Diagram.pdf) of Milestone 1.
