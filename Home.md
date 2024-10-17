@@ -12,3 +12,6 @@ In this document, we record the feedback and insights from our team retrospectiv
 Each team member documents their personal reflections on their contributions, challenges, and areas for growth throughout the sprint.
 [Individual Retrospective (Rihab Belmekki)](https://docs.google.com/spreadsheets/d/1oqscjKKtsAcrg3W6rlF6WQlXtfxCPd5NnQhQt1-BgSo/edit?usp=sharing)
 [Individual Retrospective (Adrien Bousquié)](https://docs.google.com/spreadsheets/d/1eqzIAkgul4uq_Fc4iXMm53feRHg574ArSVCxcaDXybA/edit?gid=1879341638#gid=1879341638)
+
+
+4. This is the [Architecture Diagram](https://github.com/user-attachments/files/17416963/Architecture.Diagram.pdf) of Milestone 1.
