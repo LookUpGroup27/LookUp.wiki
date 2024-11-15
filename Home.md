@@ -20,4 +20,7 @@ Each team member documents their personal reflections on their contributions, ch
 
 4. This is the [Architecture Diagram](https://github.com/user-attachments/files/17416963/Architecture.Diagram.pdf) of Milestone 1.
 
-5. [Figma link](https://www.figma.com/design/oYVrPXKweNSq0xXnwsumQy/LookUp-APP-Mockup?node-id=0-1&t=O77LUZyjHzARZ4HX-1)
+5. This is the [Architecture Diagram](https://github.com/user-attachments/files/17771176/Architecture.Diagram.pdf) of Milestone 2.
+
+
+6. [Figma link](https://www.figma.com/design/oYVrPXKweNSq0xXnwsumQy/LookUp-APP-Mockup?node-id=0-1&t=O77LUZyjHzARZ4HX-1)
